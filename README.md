@@ -4,9 +4,9 @@
 
 Built by Bon, solo under Bon Studio, for [Long Tail · Seeker Mobile Apps](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data). Native Android, English, Android 8 or later. No payment, swap, custody or transaction submission.
 
-[Download the signed APK](https://github.com/show5rakuten-png/boothmark/releases/download/v0.3.1/Boothmark.apk) · English demo (publication pending) · [60-second guide](docs/quick-start.md) · [Test results](docs/tests.md)
+[Download the signed APK](https://github.com/show5rakuten-png/boothmark/releases/download/v0.3.1/Boothmark.apk) · [Watch the 1:52 demo](https://www.youtube.com/watch?v=Ysw4NFOqj44) · [60-second guide](docs/quick-start.md) · [Test results](docs/tests.md)
 
-The APK link above is the planned release address. Public downloads and the demo link are pending approval. For private review, open the supplied Boothmark.apk and Boothmark-demo.mp4 locally. Live prices use the [hosted service](https://boothmark-market.boothmark-561c4f.workers.dev/). No local proxy or API key is needed by reviewers.
+Install version 0.3.1 on Android. Start with the offline samples, then use a test wallet to sign a live quote. Check the APK checksum in the [release notes](https://github.com/show5rakuten-png/boothmark/releases/tag/v0.3.1). Live prices use the [hosted service](https://boothmark-market.boothmark-561c4f.workers.dev/). No local proxy or API key is needed by reviewers.
 
 [Bon Studio on X](https://x.com/BonStudioDev) · [Support](mailto:bonstudio.dev@proton.me) · [Privacy](https://boothmark-market.boothmark-561c4f.workers.dev/privacy) · [Terms](https://boothmark-market.boothmark-561c4f.workers.dev/terms) · [Copyright](https://boothmark-market.boothmark-561c4f.workers.dev/copyright)
 
@@ -15,13 +15,13 @@ The APK link above is the planned release address. Public downloads and the demo
 1. Tap **Try two sample quotes**. Both training messages have real Ed25519 signatures and expired timestamps. Their $0.008 example price is fictional. The first asks for 750 SKR, worth $6 at that rate.
 2. Tap **Compare a second quote**. A different wallet signed 625 SKR, worth $5. Both signatures pass. Confirm the actual shop independently.
 3. Change **750 to 759** with one tap. The original signature fails. This entire guide works offline.
-4. For the live judging flow, install [official Fake Wallet v1](https://github.com/solana-mobile/mobile-wallet-adapter/releases) on a disposable emulator. Tap **Make a live quote**, connect, sign the message and open the card on the same phone. Keep it as the first quote and repeat with a different amount. Never import a funded seed.
+4. For the live judging flow, install [the tested official Fake Wallet v1 APK](https://github.com/solana-mobile/mobile-wallet-adapter/releases/download/%40solana-mobile/wallet-adapter-mobile%403.0.1/fakewallet-v1-debug.apk) on a disposable emulator. Tap **Make a live quote**, connect, sign the message and open the card on the same phone. Keep it as the first quote and repeat with a different amount. Never import a funded seed.
 
 ## Recorded on Android 14
 
 <img src="docs/screens/home.png" width="23%" alt="Buyer can open the offline guide or scan an offer"> <img src="docs/screens/connect.png" width="23%" alt="Fake Wallet verifies the Android domain"> <img src="docs/screens/gap.png" width="23%" alt="A valid signature, unverified shop and price gap"> <img src="docs/screens/realpair.png" width="23%" alt="Two live signed quotes compared at one reference price">
 
-## How Coingecko API is used
+## How CoinGecko API is used
 
 [Powered by CoinGecko API](https://www.coingecko.com/en/api/). The Worker checks a finalized Solana mint and its decimals through PublicNode. It reads CoinGecko on-chain token pricing and the first page of pools for that exact mint. Both pool orientations are supported. It deduplicates pools, ranks by reported USD reserves and shows up to three prices, recent activity and the largest two-sided reserve. Liquidity can be thin. A reference cannot guarantee execution.
 

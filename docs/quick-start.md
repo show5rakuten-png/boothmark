@@ -11,7 +11,7 @@ No wallet, balance, camera or connection is needed for the first three steps.
 
 ## Verify the wallet flow
 
-Install the official Fake Wallet on a disposable Android emulator. Keep Coffee, $5 and SKR. Use the suggested quantity or enter a different one. Connect, look for domain verification, approve the quote message and tap Check this card on this phone beneath the QR. No transaction is needed.
+Install [the official Fake Wallet v1 debug APK](https://github.com/solana-mobile/mobile-wallet-adapter/releases/download/%40solana-mobile/wallet-adapter-mobile%403.0.1/fakewallet-v1-debug.apk) on a disposable Android emulator. This is the build used in the demo. Its SHA-256 is `269c0357b05d039dc544d777a06fb10092c340d9606a89d192911d7ba82da3aa`. Never enter a funded seed phrase. Keep Coffee, $5 and SKR. Use the suggested quantity or enter a different one. Connect, look for domain verification, approve the quote message and tap Check this card on this phone beneath the QR. No transaction is needed.
 
 Open How was this calculated? and inspect the pool evidence. Tap Keep as first quote. Make and sign another offer for the same item, USD price and mint with a different quantity, then check it. Both wallet signatures are checked separately. The comparison uses one reference price. A signed difference in token units remains readable offline. Confirm size, fees and the seller in person.
 
